@@ -446,7 +446,7 @@ clear the relevant kvstore directories, and restart.
   - Added sanitized `.jsonl` sample fixtures for both new datatypes
 - **0.2.3** — 2026-06-10
   - Docs: add Data Contract section mapping all 9 inputs/datatypes to Splunk sourcetypes and the `gemini` index
-    (knowledge objects in VisiCore_TA_AI_Observability v0.2.0+)
+    (knowledge objects in the companion AI observability TA v0.2.0+)
   - Docs: add org-wide OTLP Port Allocation table — document the 4317 conflict with cc-edge-claude-code-otel and the
     recommended `4321` override when co-deployed (the shipped `inputs.yml` default is unchanged)
   - Includes the `gemini-cli-sessions` fix from #10: also match `.jsonl` session files written by Gemini CLI 0.43.0+;
@@ -476,15 +476,15 @@ clear the relevant kvstore directories, and restart.
 
 ## Authors
 
-- Andrew Hendrix - <Andrewh@VisiCoreTech.com>
-- Jacob Evans - <jevans@VisiCoreTech.com>
+- Andrew Hendrix
+- Jacob Evans
 
-To contact us, please email <CriblPacks@VisiCoreTech.com>.
+To contact us, please reach the pack maintainers on [Cribl Community Slack](https://cribl-community.slack.com).
 
 ## Contributing to the Pack
 
-To contribute to this Pack, or to report any issues or enhancement requests, please connect with **VisiCore Tech** on
-[Cribl Community Slack](https://cribl-community.slack.com) or email us at: <CriblPacks@visicoretech.com>.
+To contribute to this Pack, or to report any issues or enhancement requests, please connect with **the pack maintainers** on
+[Cribl Community Slack](https://cribl-community.slack.com).
 
 ## License
 
