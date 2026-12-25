@@ -20,7 +20,6 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: true
     type: file
     path: "$GEMINI_HOME/.gemini/tmp"
     metadata:
@@ -47,7 +46,6 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: true
     type: file
     path: "$GEMINI_HOME/.gemini/tmp"
     metadata:
@@ -74,7 +72,7 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: false
+    depth: 0
     type: file
     path: "$GEMINI_HOME/.gemini"
     metadata:
@@ -101,7 +99,7 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: false
+    depth: 0
     type: file
     path: "$GEMINI_HOME/.gemini"
     metadata:
@@ -128,7 +126,6 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: true
     type: file
     path: "$GEMINI_HOME/Library/Application Support/Antigravity/logs"
     metadata:
@@ -155,7 +152,6 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: true
     type: file
     path: "$GEMINI_HOME/.gemini/antigravity/brain"
     metadata:
@@ -182,7 +178,7 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: false
+    depth: 0
     type: file
     path: "$GEMINI_HOME/.gemini/antigravity/annotations"
     metadata:
@@ -213,7 +209,6 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: true
     type: file
     path: "$GEMINI_HOME/.gemini/antigravity/code_tracker"
     metadata:
@@ -228,7 +223,7 @@ inputs:
     mode: manual
     interval: 60
     filenames:
-      - "transcript_full.jsonl"
+      - "*/transcript_full.jsonl"
     filterArchivedFiles: false
     tailOnly: false
     idleTimeout: 300
@@ -240,7 +235,7 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: true
+    depth: 3
     type: file
     path: "$GEMINI_HOME/.gemini/antigravity-cli/brain"
     metadata:
@@ -267,7 +262,7 @@ inputs:
     deleteFiles: false
     saltHash: false
     includeUnidentifiableBinary: false
-    recurse: false
+    depth: 0
     type: file
     path: "$GEMINI_HOME/.gemini/antigravity-cli"
     metadata:
